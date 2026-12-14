@@ -13,3 +13,4 @@ Description...
 
 # Licensing
 
+MIT Licensed to `alex-martini`, `2026`. Please check **LICENSE** for more information.
