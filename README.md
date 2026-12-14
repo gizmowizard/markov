@@ -2,7 +2,7 @@
 
 Description...
 
-# Features:
+## Features:
 
 - 1 
 - 2
@@ -11,6 +11,10 @@ Description...
 - 5
 - 6
 
-# Licensing
+## Screenshots
+
+<img src="Screenshot 2026-12-14 172923.png">
+
+## Licensing
 
 MIT Licensed to `alex-martini`, `2026`. Please check **LICENSE** for more information.
